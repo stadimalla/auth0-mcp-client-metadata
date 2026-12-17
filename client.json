@@ -1,0 +1,15 @@
+{
+  "client_id": "https://stadimalla.github.io/auth0-mcp-client-metadata/client.json",
+  "client_name": "Auth0 Code Mode demo",
+  "redirect_uris": [
+    "http://localhost:47322/callback"
+  ],
+  "token_endpoint_auth_method": "none",
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "client_uri": "https://github.com/stadimalla/auth0-mcp-client-metadata"
+}
